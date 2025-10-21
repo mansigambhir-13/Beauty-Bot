@@ -1,0 +1,9 @@
+﻿{
+    "python.analysis.extraPaths": [
+        "."
+    ],
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.diagnosticMode": "workspace",
+    "python.defaultInterpreterPath": "./venv/Scripts/python.exe"
+}

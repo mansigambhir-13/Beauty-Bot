@@ -1,0 +1,3 @@
+﻿"""
+Beauty Bot Test Package
+"""
